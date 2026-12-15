@@ -92,6 +92,6 @@ The loop keeps reading one character at a time. When `read()` returns `-1`, the 
 
 ## Group Members
 
-Emnet Tesfaye
-Eman Abdilhadi
-Hikma Abdela
+- Emnet Tesfaye
+- Eman Abdilhadi
+- Hikma Abdela
